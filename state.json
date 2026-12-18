@@ -3,9 +3,9 @@
   "commands_set": true,
   "sent": {},
   "last_run": {
-    "time": "2026-12-18T17:00:00.296855+00:00",
-    "collected": 521,
-    "candidates": 116,
+    "time": "2026-12-18T21:23:23.469477+00:00",
+    "collected": 489,
+    "candidates": 114,
     "evaluated": 0,
     "sent": 0,
     "errors": [
